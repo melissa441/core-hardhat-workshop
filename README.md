@@ -90,7 +90,7 @@ Project Structure
 │   └─ interact.js
 ├─ test/               # Sample tests for contracts
 ├─ hardhat.config.js   # Hardhat configuration
-└─ .env                # Environment variables
+└─ .env                # Environment variables 
 
 Screenshots
 ![alt text](./image.png)
